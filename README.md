@@ -10,11 +10,10 @@ I enjoy turning ideas into clean, maintainable interfaces and continuously impro
 
 Frontend
 
-* React.js (Hooks, Context API)
-* JavaScript (ES6+)
-* HTML5
-* CSS3
-* Responsive Design
+- React.js (Hooks, Context API)
+- JavaScript (ES6+)
+- Tailwind CSS
+- HTML5, CSS3 & Responsive Design
 
 Backend & Database
 
@@ -31,7 +30,21 @@ Tools
 
  Featured Projects:
 
-  *Movie Explorer
+  *ATS Resume Analyzer
+
+A React web application that parses resumes and evaluates ATS compatibility with client-side processing.
+
+* Extracts text from PDFs and images (using PDF.js and Tesseract.js / OCR).
+* Analyzes resume structure and highlights areas for improvement.
+* Built with a clean, responsive interface.
+ 
+**Tech : React.js, Vite, Tailwind CSS, PDF.js, Tesseract.js
+Try it live right now:[https://lnkd.in/efE3MTq3]
+View Project:https://github.com/RoaaArbash/ATS-resume-analyzer
+ 
+⸻ 
+
+*Movie Explorer
 
 A React.js web application for discovering movies through the OMDb API.
 
@@ -44,20 +57,6 @@ Tech: React.js, JavaScript, REST API
 
 View Project:https://github.com/RoaaArbash/movie-explorer
 
-⸻
-
-  *Little Lemon Admin Dashboard
-
-A responsive React dashboard designed for restaurant management.
-
-* Built reusable React components
-* Used useState and useEffect for state management
-* Implemented LocalStorage persistence
-* Focused on responsive UI and usability
-
-Tech: React.js, JavaScript, Chakra UI
-
-View Project:https://github.com/RoaaArbash/little-lemon-admin-dashboard
 
 ⸻
 
@@ -96,7 +95,7 @@ Arab International University (AIU)
 
   *Certifications
 
-* Meta Front-End Developer Professional Certificate
+* Advanced React
 * Programming with JavaScript
 * HTML and CSS in Depth
 * Principles of UX/UI Design
