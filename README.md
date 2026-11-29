@@ -39,7 +39,9 @@ A React web application that parses resumes and evaluates ATS compatibility with
 * Built with a clean, responsive interface.
  
 **Tech : React.js, Vite, Tailwind CSS, PDF.js, Tesseract.js
+
 Try it live right now:[https://lnkd.in/efE3MTq3]
+
 View Project:https://github.com/RoaaArbash/ATS-resume-analyzer
  
 ⸻ 
