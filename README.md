@@ -106,3 +106,4 @@ Arab International University (AIU)
 
 * LinkedIn:[ Roaa Arbash](https://www.linkedin.com/in/roaa-arbash-dev/)
 * Email: roarbash@gmail.com
+* my cv :https://github.com/RoaaArbash/RoaaArbash/blob/main/ROAA_ARBASH.pdf
